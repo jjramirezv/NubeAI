@@ -50,7 +50,13 @@ app = FastAPI(
   version="1.1.0",
 )
 
-origins = ["http://localhost:3000", "http://localhost", "http://127.0.0.1:3000", "http://localhost:8080", "null"]
+origins = [
+    "https://nube-ai-frontend-git-main-jelibeths-projects.vercel.app",  # tu frontend en Vercel (producción)
+    "http://localhost:3000",   # dev React
+    "http://127.0.0.1:3000",   # dev alternativa
+    "http://localhost:8080",   
+    "http://nube-ai-frontend-pz0n22qfe-jelibeths-projects.vercel.app"
+]
 app.add_middleware(
   CORSMiddleware,
   allow_origins=origins,
